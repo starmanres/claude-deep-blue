@@ -1,0 +1,5 @@
+{
+  "name": "claude-deep-blue",
+  "owner": { "name": "starmanres" },
+  "plugins": [{ "name": "deep-blue", "source": "./" }]
+}
